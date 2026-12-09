@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ACHIEVOX NEXUS Dashboard">
+    <link rel="icon" type="image/png" href="assets/achievox-nexus-logo.png">
+
+    <title>
+        ACHIEVOX NEXUS | Dashboard
+    </title>
+
+
+    <!-- =====================================================
+         GOOGLE FONT
+    ====================================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- =====================================================
+         EXISTING DASHBOARD CSS
+    ====================================================== -->
+
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     APP
+====================================================== -->
+
+<div class="app">
+
+
+    <!-- =================================================
+         SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+
+        <!-- BRAND -->
+
+        <div class="brand">
+
+            <img class="brand-logo" src="assets/achievox-nexus-logo.png" alt="">
+
+            <div class="brand-name">
+
+                <strong>
+                    ACHIEVOX
+                </strong>
+
+                <small>
+                    NEXUS
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+
+            <!-- COMMAND -->
+
+            <div class="nav-group">
+
+                <p>
+                    COMMAND
+                </p>
+
+
+                <a href="dashboard.html"
+                   class="nav-item active">
+
+                    <span class="nav-icon">
+                        ⌂
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a href="#topAchievers"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ♙
+                    </span>
+
+                    <span>
+                        Students
+                    </span>
+
+                </a>
+
+
+                <a href="#recentAchievements"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ◆
+                    </span>
+
+                    <span>
+                        Achievements
+                    </span>
+
+                </a>
+
+
+                <a href="#verification"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ▣
+                    </span>
+
+                    <span>
+                        Certificates
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- INTELLIGENCE -->
+
+            <div class="nav-group">
+
+                <p>
+                    INTELLIGENCE
+                </p>
+
+
+                <a href="#verification"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Search & Verify
+                    </span>
+
+                </a>
+
+
+                <a href="#achievementAnalytics"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ◫
+                    </span>
+
+                    <span>
+                        Analytics
+                    </span>
+
+                </a>
+
+
+                <a href="#reportButton"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ▤
+                    </span>
+
+                    <span>
+                        Reports
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- SYSTEM -->
+
+            <div class="nav-group">
+
+                <p>
+                    SYSTEM
+                </p>
+
+
+                <a href="#profileDropdown"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ⚙
+                    </span>
+
+                    <span>
+                        Admin Panel
+                    </span>
+
+                </a>
+
+
+                <a href="#profileDropdown"
+                   class="nav-item">
+
+                    <span class="nav-icon">
+                        ◌
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- SIDEBAR VERIFY -->
+
+        <div class="sidebar-verify">
+
+            <div class="verify-icon">
+                ✓
+            </div>
+
+            <h4>
+                Certificate Verification
+            </h4>
+
+            <p>
+                Verify any certificate instantly
+                using Certificate ID.
+            </p>
+
+            <a href="#verification">
+                Verify Now →
+            </a>
+
+        </div>
+
+
+        <!-- SYSTEM STATUS -->
+
+        <div class="system-status">
+
+            <span class="status-dot"></span>
+
+            <span>
+                System Operational
+            </span>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =================================================
+         MAIN
+    ================================================== -->
+
+    <main class="main">
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="topbar">
+
+
+            <!-- MOBILE BUTTON -->
+
+            <button
+                class="mobile-menu"
+                id="mobileMenuBtn">
+
+                ☰
+
+            </button>
+
+
+            <!-- BREADCRUMB -->
+
+            <div class="breadcrumb">
+
+                <span>
+                    Command Center
+                </span>
+
+                <b>
+                    /
+                </b>
+
+                <strong>
+                    Dashboard
+                </strong>
+
+            </div>
+
+
+            <!-- TOP RIGHT -->
+
+            <div class="topbar-right">
+
+
+                <!-- SEARCH -->
+
+                <div class="search-box">
+
+                    <span>
+                        ⌕
+                    </span>
+
+                    <input
+                        type="search"
+                        placeholder="Search students, certificates...">
+
+                </div>
+
+
+                <!-- NOTIFICATION -->
+
+                <button
+                    class="icon-button"
+                    id="notificationButton">
+
+                    ♢
+
+                    <i></i>
+
+                </button>
+
+
+                <!-- PROFILE -->
+
+                <button
+                    class="profile-button"
+                    id="profileButton"
+                    type="button"
+                    aria-haspopup="true"
+                    aria-controls="profileDropdown"
+                    aria-expanded="false">
+
+
+                    <div class="avatar" id="profileButtonAvatar">
+                        AD
+                    </div>
+
+
+                    <div class="profile-text">
+
+                        <strong id="profileButtonName">Admin</strong>
+
+                        <small>
+                            Super Admin
+                        </small>
+
+                    </div>
+
+
+                    <span>
+                        ⌄
+                    </span>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             CONTENT
+        ================================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================================
+                 HERO
+            ================================================== -->
+
+            <section class="hero">
+
+
+                <div class="hero-text">
+
+                    <span>
+                        ACHIEVEMENT INTELLIGENCE
+                        COMMAND CENTER
+                    </span>
+
+                    <h1>
+                        Welcome back, Admin
+                    </h1>
+
+                    <p>
+                        Monitor student achievements,
+                        certificates and institutional
+                        performance from one intelligent
+                        workspace.
+                    </p>
+
+                </div>
+
+
+                <div class="hero-actions">
+
+                    <button
+                        class="btn secondary"
+                        id="reportButton">
+
+                        ▤
+
+                        Generate Report
+
+                    </button>
+
+
+                    <button
+                        class="btn primary"
+                        id="achievementButton">
+
+                        ＋
+
+                        Add Achievement
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <dialog class="achievement-dialog" id="achievementDialog" aria-labelledby="achievementDialogTitle">
+                <form id="achievementEntryForm">
+                    <div class="achievement-dialog-heading">
+                        <div>
+                            <span class="luxury-eyebrow">RECORD A MILESTONE</span>
+                            <h2 id="achievementDialogTitle">Add achievement</h2>
+                            <p>Enter the student and achievement details below.</p>
+                        </div>
+                        <button class="dialog-close" id="closeAchievementDialog" type="button" aria-label="Close form">×</button>
+                    </div>
+
+                    <div class="achievement-form-grid">
+                        <label>
+                            Student name *
+                            <input name="studentName" type="text" autocomplete="name" required>
+                        </label>
+                        <label>
+                            Roll number *
+                            <input name="rollNo" type="text" required>
+                        </label>
+                        <label>
+                            Department
+                            <input name="department" type="text">
+                        </label>
+                        <label>
+                            Achievement title *
+                            <input name="achievementTitle" type="text" required>
+                        </label>
+                        <label>
+                            Category *
+                            <select name="category" required>
+                                <option value="">Choose a category</option>
+                                <option>Academic</option>
+                                <option>Technical</option>
+                                <option>Sports</option>
+                                <option>Cultural</option>
+                                <option>Research</option>
+                                <option>Leadership</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+                        <label>
+                            Level
+                            <select name="level">
+                                <option value="">Choose a level</option>
+                                <option>Institutional</option>
+                                <option>District</option>
+                                <option>State</option>
+                                <option>National</option>
+                                <option>International</option>
+                            </select>
+                        </label>
+                        <label>
+                            Position / result
+                            <input name="position" type="text" placeholder="e.g. 1st place">
+                        </label>
+                        <label>
+                            Event name
+                            <input name="eventName" type="text">
+                        </label>
+                        <label>
+                            Achievement date *
+                            <input name="achievementDate" type="date" required>
+                        </label>
+                        <label>
+                            Certificate URL
+                            <input name="certificateURL" type="url" placeholder="https://...">
+                        </label>
+                        <label class="certificate-photo-field">
+                            Certificate photo
+                            <input id="certificatePhotoInput" name="certificatePhoto" type="file" accept="image/*" capture="environment">
+                            <small>On a phone, use the camera to photograph a paper certificate. You can also choose an image.</small>
+                        </label>
+                    </div>
+
+                    <div class="certificate-photo-preview" id="certificatePhotoPreview" hidden>
+                        <img id="certificatePhotoPreviewImage" alt="Certificate photo preview">
+                        <span id="certificatePhotoFileName"></span>
+                        <button id="removeCertificatePhoto" type="button" class="remove-certificate-photo">Remove photo</button>
+                    </div>
+
+                    <p class="achievement-form-message" id="achievementFormMessage" role="alert" hidden></p>
+                    <div class="achievement-form-actions">
+                        <button class="btn secondary" id="cancelAchievementEntry" type="button">Cancel</button>
+                        <button class="btn primary" id="saveAchievementButton" type="submit">Save achievement</button>
+                    </div>
+                </form>
+            </dialog>
+
+
+            <!-- =================================================
+                 STAT CARDS
+            ================================================== -->
+
+            <section class="stats">
+
+
+                <!-- STUDENTS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon blue">
+                            ♙
+                        </div>
+
+                    </div>
+
+                    <h2 id="totalStudents">
+                        —
+                    </h2>
+
+                    <h3>
+                        Total Students
+                    </h3>
+
+                    <p>
+                        students with achievement records
+                    </p>
+
+                </article>
+
+
+                <!-- ACHIEVEMENTS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon purple">
+                            ◆
+                        </div>
+
+                    </div>
+
+                    <h2 id="totalAchievements">
+                        —
+                    </h2>
+
+                    <h3>
+                        Total Achievements
+                    </h3>
+
+                    <p>
+                        achievement records on file
+                    </p>
+
+                </article>
+
+
+                <!-- CERTIFICATES -->
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon cyan">
+                            ▣
+                        </div>
+
+                    </div>
+
+                    <h2 id="totalCertificates">
+                        —
+                    </h2>
+
+                    <h3>
+                        Certificates
+                    </h3>
+
+                    <p>
+                        certificates attached to records
+                    </p>
+
+                </article>
+
+
+                <!-- VERIFICATION -->
+
+                <article class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon green">
+                            ✓
+                        </div>
+
+                    </div>
+
+                    <h2 id="totalCategories">
+                        —
+                    </h2>
+
+                    <h3>
+                        Categories Tracked
+                    </h3>
+
+                    <p>
+                        represented in records
+                    </p>
+
+                </article>
+
+            </section>
+
+
+            <!-- =================================================
+                 EXISTING ANALYTICS ROW
+            ================================================== -->
+
+            <section class="analytics-row">
+
+
+                <!-- ACHIEVEMENT GROWTH -->
+
+                <article class="card growth-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h2>
+                                Achievement Growth
+                            </h2>
+
+                            <p>
+                                Monthly achievement activity
+                            </p>
+
+                        </div>
+
+
+                        <select id="periodSelect">
+
+                            <option>
+                                Last 7 months
+                            </option>
+
+                            <option>
+                                Last 12 months
+                            </option>
+
+                            <option>
+                                This year
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- GRAPH -->
+
+                    <div class="dashboard-growth-visual">
+                        <canvas id="dashboardGrowthChart"></canvas>
+                        <p id="dashboardGrowthEmpty" hidden>
+                            Monthly activity will appear once live achievement records are connected.
+                        </p>
+                    </div>
+
+                    <div class="graph" hidden>
+
+
+                        <div class="y-axis">
+
+                            <span>500</span>
+                            <span>400</span>
+                            <span>300</span>
+                            <span>200</span>
+                            <span>100</span>
+                            <span>0</span>
+
+                        </div>
+
+
+                        <div class="graph-body">
+
+
+                            <div class="grid-lines">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </div>
+
+
+                            <svg
+                                viewBox="0 0 700 250"
+                                preserveAspectRatio="none">
+
+
+                                <defs>
+
+                                    <linearGradient
+                                        id="areaGradient"
+                                        x1="0"
+                                        y1="0"
+                                        x2="0"
+                                        y2="1">
+
+                                        <stop
+                                            offset="0%"
+                                            stop-opacity=".28"/>
+
+                                        <stop
+                                            offset="100%"
+                                            stop-opacity="0"/>
+
+                                    </linearGradient>
+
+                                </defs>
+
+
+                                <path
+                                    class="area"
+                                    d="
+                                    M0 210
+                                    C80 195 120 160 190 172
+                                    S280 112 355 138
+                                    S450 92 525 113
+                                    S630 70 700 82
+                                    L700 250
+                                    L0 250
+                                    Z">
+                                </path>
+
+
+                                <path
+                                    class="line"
+                                    d="
+                                    M0 210
+                                    C80 195 120 160 190 172
+                                    S280 112 355 138
+                                    S450 92 525 113
+                                    S630 70 700 82">
+                                </path>
+
+
+                                <circle
+                                    cx="190"
+                                    cy="172"
+                                    r="5"/>
+
+                                <circle
+                                    cx="355"
+                                    cy="138"
+                                    r="5"/>
+
+                                <circle
+                                    cx="525"
+                                    cy="113"
+                                    r="5"/>
+
+                                <circle
+                                    cx="700"
+                                    cy="82"
+                                    r="5"/>
+
+                            </svg>
+
+
+                            <div class="months">
+
+                                <span>Feb</span>
+                                <span>Mar</span>
+                                <span>Apr</span>
+                                <span>May</span>
+                                <span>Jun</span>
+                                <span>Jul</span>
+                                <span>Aug</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DEPARTMENT -->
+
+                <article class="card department-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h2>
+                                Department Performance
+                            </h2>
+
+                            <p>
+                                Achievement distribution
+                            </p>
+
+                        </div>
+
+                        <button class="more-button">
+                            •••
+                        </button>
+
+                    </div>
+
+
+                    <div class="departments" id="departmentPerformance">
+                        <div class="dashboard-data-empty">
+                            Department totals will appear when live records are available.
+                        </div>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =========================================================
+                 NEW
+                 ACHIEVEMENT PERFORMANCE ANALYTICS
+            ========================================================== -->
+
+            <section class="achievement-analytics-section"
+                     id="achievementAnalytics">
+
+
+                <!-- HEADER -->
+
+                <div class="analytics-header">
+
+
+                    <div class="analytics-title-area">
+
+                        <div class="analytics-icon">
+
+                            <i class="fas fa-chart-line"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>
+                                Achievement Performance Analytics
+                            </h2>
+
+                            <p>
+                                Student Achievement Intelligence Dashboard
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACTIONS -->
+
+                    <div class="analytics-actions">
+
+
+                        <button
+                            type="button"
+                            class="analytics-action-btn"
+                            id="refreshAchievementChart"
+                            title="Refresh analytics">
+
+                            <i class="fas fa-sync-alt"></i>
+
+                            <span>
+                                Refresh
+                            </span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="analytics-action-btn"
+                            id="exportAchievementChart"
+                            title="Export chart as PNG">
+
+                            <i class="fas fa-download"></i>
+
+                            <span>
+                                Export PNG
+                            </span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="analytics-action-btn icon-only"
+                            id="fullscreenAchievementChart"
+                            title="Fullscreen chart">
+
+                            <i class="fas fa-expand"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FILTERS -->
+
+                <div class="analytics-controls">
+
+
+                    <div class="analytics-filter-group">
+
+                        <label for="achievementTimeFilter">
+
+                            <i class="fas fa-calendar-alt"></i>
+
+                            Time Period
+
+                        </label>
+
+
+                        <select
+                            id="achievementTimeFilter"
+                            class="analytics-select">
+
+                            <option value="all">
+                                All Time
+                            </option>
+
+                            <option value="year">
+                                This Year
+                            </option>
+
+                            <option value="month">
+                                This Month
+                            </option>
+
+                            <option value="6months">
+                                Last 6 Months
+                            </option>
+
+                            <option value="30days">
+                                Last 30 Days
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="analytics-filter-group">
+
+                        <label for="achievementCategoryFilter">
+
+                            <i class="fas fa-layer-group"></i>
+
+                            Category
+
+                        </label>
+
+
+                        <select
+                            id="achievementCategoryFilter"
+                            class="analytics-select">
+
+                            <option value="all">
+                                All Categories
+                            </option>
+
+                            <option value="Academic">
+                                Academic
+                            </option>
+
+                            <option value="Sports">
+                                Sports
+                            </option>
+
+                            <option value="Cultural">
+                                Cultural
+                            </option>
+
+                            <option value="Technical">
+                                Technical
+                            </option>
+
+                            <option value="Hackathon">
+                                Hackathon
+                            </option>
+
+                            <option value="Competition">
+                                Competition
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="analytics-live-status">
+
+                        <span class="live-status-dot"></span>
+
+                        <span id="analyticsLastUpdated">
+                            Waiting for data...
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- KPI CARDS -->
+
+                <div class="analytics-kpi-grid">
+
+
+                    <div class="analytics-kpi-card">
+
+                        <div class="kpi-icon">
+
+                            <i class="fas fa-trophy"></i>
+
+                        </div>
+
+                        <div class="kpi-content">
+
+                            <span>
+                                Total Achievements
+                            </span>
+
+                            <strong id="analyticsTotalAchievements">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="analytics-kpi-card">
+
+                        <div class="kpi-icon">
+
+                            <i class="fas fa-certificate"></i>
+
+                        </div>
+
+                        <div class="kpi-content">
+
+                            <span>
+                                Certificates
+                            </span>
+
+                            <strong id="analyticsCertificates">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="analytics-kpi-card">
+
+                        <div class="kpi-icon">
+
+                            <i class="fas fa-user-graduate"></i>
+
+                        </div>
+
+                        <div class="kpi-content">
+
+                            <span>
+                                Students Participated
+                            </span>
+
+                            <strong id="analyticsStudents">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="analytics-kpi-card">
+
+                        <div class="kpi-icon">
+
+                            <i class="fas fa-medal"></i>
+
+                        </div>
+
+                        <div class="kpi-content">
+
+                            <span>
+                                Winners
+                            </span>
+
+                            <strong id="analyticsWinners">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="analytics-kpi-card">
+
+                        <div class="kpi-icon">
+
+                            <i class="fas fa-chart-area"></i>
+
+                        </div>
+
+                        <div class="kpi-content">
+
+                            <span>
+                                Achievement Growth
+                            </span>
+
+                            <strong id="analyticsGrowth">
+                                0%
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHART CARD -->
+
+                <div class="analytics-chart-card"
+                     id="achievementChartCard">
+
+
+                    <div class="analytics-chart-topbar">
+
+                        <div>
+
+                            <h3>
+                                Achievement Performance
+                            </h3>
+
+                            <span>
+                                Real-time Firestore achievement intelligence
+                            </span>
+
+                        </div>
+
+
+                        <div class="chart-status">
+
+                            <span class="chart-status-dot"></span>
+
+                            <span>
+                                Live Data
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LOADING -->
+
+                    <div
+                        class="analytics-loading"
+                        id="achievementChartLoading">
+
+                        <div class="analytics-spinner"></div>
+
+                        <p>
+                            Loading Achievement Analytics...
+                        </p>
+
+                    </div>
+
+
+                    <!-- EMPTY -->
+
+                    <div
+                        class="analytics-empty"
+                        id="achievementChartEmpty"
+                        style="display:none;">
+
+                        <div class="empty-icon">
+
+                            <i class="fas fa-chart-bar"></i>
+
+                        </div>
+
+                        <h3>
+                            No achievement data available yet.
+                        </h3>
+
+                        <p>
+                            Add achievement records to Firestore
+                            to generate performance analytics.
+                        </p>
+
+                    </div>
+
+
+                    <!-- CHART -->
+
+                    <div
+                        class="analytics-chart-wrapper"
+                        id="achievementChartWrapper"
+                        style="display:none;">
+
+                        <div class="analytics-chart-scroll">
+
+                            <canvas
+                                id="achievementPerformanceChart">
+                            </canvas>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- POINT INFORMATION -->
+
+                    <div
+                        class="achievement-point-info"
+                        id="achievementPointInfo"
+                        style="display:none;">
+
+
+                        <div class="point-info-header">
+
+                            <div>
+
+                                <span>
+                                    Selected Data Point
+                                </span>
+
+                                <h4 id="pointCategory">
+                                    Category
+                                </h4>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                id="closePointInfo"
+                                class="point-close-btn">
+
+                                <i class="fas fa-times"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="point-info-grid">
+
+
+                            <div>
+
+                                <span>
+                                    Achievement Count
+                                </span>
+
+                                <strong id="pointAchievementCount">
+                                    0
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Students
+                                </span>
+
+                                <strong id="pointStudents">
+                                    0
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Certificates
+                                </span>
+
+                                <strong id="pointCertificates">
+                                    0
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Top Achievement
+                                </span>
+
+                                <strong id="pointTopAchievement">
+                                    —
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 BOTTOM SECTION
+            ================================================== -->
+
+            <section class="bottom-row">
+
+
+                <!-- RECENT ACHIEVEMENTS -->
+
+                <article class="card recent-card" id="recentAchievementsSection">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h2>
+                                Recent Achievements
+                            </h2>
+
+                            <p>
+                                Latest student accomplishments
+                            </p>
+
+                        </div>
+
+
+                        <a href="#recentAchievements">
+                            View all →
+                        </a>
+
+                    </div>
+
+
+                    <div class="achievement-list" id="recentAchievements">
+                        <div class="dashboard-data-empty">
+                            Connecting to live achievement records…
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- TOP ACHIEVERS -->
+
+                <article class="card top-achievers" id="topAchievers">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <h2>
+                                Top Achievers
+                            </h2>
+
+                            <p>
+                                Current achievement leaders
+                            </p>
+
+                        </div>
+
+                        <button class="more-button">
+                            •••
+                        </button>
+
+                    </div>
+
+
+                    <div class="ranking" id="topAchieversList">
+                        <div class="dashboard-data-empty">
+                            Student rankings will appear when live records are available.
+                        </div>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =================================================
+                 CERTIFICATE VERIFICATION
+            ================================================== -->
+
+            <section class="verification" id="verification">
+
+
+                <div class="verification-text">
+
+                    <span>
+                        PUBLIC VERIFICATION
+                    </span>
+
+                    <h2>
+                        Verify a Certificate
+                    </h2>
+
+                    <p>
+                        Enter a Certificate ID to verify
+                        authenticity instantly.
+                    </p>
+
+                </div>
+
+
+                <form id="verificationForm">
+
+                    <input
+                        type="text"
+                        id="certificateId"
+                        placeholder="AXN-2026-CSE-000124"
+                        required>
+
+                    <button
+                        type="submit"
+                        class="btn primary">
+
+                        Verify Certificate
+
+                    </button>
+
+                </form>
+
+
+                <div
+                    class="verification-result"
+                    id="verificationResult">
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="footer">
+
+            <span>
+                © 2026 ACHIEVOX NEXUS
+            </span>
+
+            <b>•</b>
+
+            <span>
+                Achievement Intelligence Command Center
+            </span>
+
+            <b>•</b>
+
+            <span class="operational">
+                ● System Operational
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- =====================================================
+     PROFILE DROPDOWN
+====================================================== -->
+
+<div
+    class="profile-dropdown"
+    id="profileDropdown"
+    role="menu"
+    aria-label="Profile menu">
+
+
+    <div class="profile-user">
+
+        <div class="avatar" id="profileMenuAvatar">
+            AD
+        </div>
+
+        <div>
+
+            <strong id="profileMenuName">Administrator</strong>
+
+            <small id="profileMenuEmail">Demo account</small>
+
+        </div>
+
+    </div>
+
+
+    <hr>
+
+
+    <button id="openProfileButton" type="button" role="menuitem">
+        👤 My Profile
+    </button>
+
+    <button id="openAccountSettingsButton" type="button" role="menuitem">
+        ⚙ Account Settings
+    </button>
+
+    <button id="logoutButton" type="button" role="menuitem">
+        ↪ Logout
+    </button>
+
+</div>
+
+<dialog class="account-dialog" id="profileDetailsDialog" aria-labelledby="profileDetailsTitle">
+    <div class="account-dialog-heading">
+        <div>
+            <span class="luxury-eyebrow">YOUR ACCOUNT</span>
+            <h2 id="profileDetailsTitle">My profile</h2>
+        </div>
+        <button class="dialog-close" type="button" data-close-dialog="profileDetailsDialog" aria-label="Close profile">×</button>
+    </div>
+    <dl class="profile-details-list">
+        <div><dt>Name</dt><dd id="profileDetailsName">Administrator</dd></div>
+        <div><dt>Email</dt><dd id="profileDetailsEmail">Demo account</dd></div>
+        <div><dt>Account type</dt><dd id="profileDetailsRole">Demo preview</dd></div>
+    </dl>
+    <p class="account-dialog-note" id="profileAccountNote">This preview does not use Firebase Authentication.</p>
+</dialog>
+
+<dialog class="account-dialog" id="accountSettingsDialog" aria-labelledby="accountSettingsTitle">
+    <form id="accountSettingsForm">
+        <div class="account-dialog-heading">
+            <div>
+                <span class="luxury-eyebrow">PERSONAL PREFERENCES</span>
+                <h2 id="accountSettingsTitle">Account settings</h2>
+            </div>
+            <button class="dialog-close" type="button" data-close-dialog="accountSettingsDialog" aria-label="Close settings">×</button>
+        </div>
+        <label class="account-setting-field">
+            Display name
+            <input id="accountDisplayName" name="displayName" type="text" maxlength="80" required>
+        </label>
+        <p class="account-dialog-note">This name is saved in this browser only. Firebase profile editing requires an authenticated account.</p>
+        <p class="achievement-form-message" id="accountSettingsMessage" role="status" hidden></p>
+        <div class="achievement-form-actions">
+            <button class="btn secondary" type="button" data-close-dialog="accountSettingsDialog">Cancel</button>
+            <button class="btn primary" type="submit">Save settings</button>
+        </div>
+    </form>
+</dialog>
+
+<!-- =====================================================
+     TOAST
+====================================================== -->
+
+<div
+    class="toast"
+    id="toast">
+
+</div>
+
+
+<!-- =====================================================
+     CHART.JS
+====================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+
+
+<!-- =====================================================
+     FIREBASE SDK
+====================================================== -->
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+
+
+<!-- =====================================================
+     APP & FIREBASE JAVASCRIPT
+====================================================== -->
+
+<script src="js/firebase.js"></script>
+<script src="js/app.js"></script>
+
+
+<!-- =====================================================
+     EXISTING DASHBOARD JAVASCRIPT
+====================================================== -->
+
+<script src="js/dashboard.js"></script>
+
+
+<!-- =====================================================
+     NEW ACHIEVEMENT ANALYTICS JAVASCRIPT
+====================================================== -->
+
+<script src="js/analysis.js"></script>
+
+
+</body>
+
+</html>
